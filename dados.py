@@ -1,13 +1,13 @@
 import json
 
-nome = input("Nome: ")
-idade = input("Idade: ")
-cidade = input("Cidade: ")
+Name = input("Name: ")
+Age = input("Age: ")
+City = input("City: ")
 
 dados = {
-    "nome": nome,
-    "idade": idade,
-    "cidade": cidade
+    "Name": Name,
+    "Age": Age,
+    "City": City
 }
 
 json_output = json.dumps(dados, ensure_ascii=False, indent=4)
@@ -15,5 +15,5 @@ json_output = json.dumps(dados, ensure_ascii=False, indent=4)
 with open("dados.json", "w", encoding="utf-8") as arquivo:
     arquivo.write(json_output)
 
-print("\nJSON gerado:")
+print("\nJSON:")
 print(json_output)
